@@ -16,3 +16,7 @@ Welcome to the study wiki!
   * 용어2-1
 # 문서링크
 [Test] (http://github.com/rbghrla/study)
+
+[미생성 문서1] (http://github.com/rbghrla/study/wiki/미생성)
+
+[[미생성 문서2]] 
